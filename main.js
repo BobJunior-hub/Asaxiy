@@ -63,7 +63,6 @@
     }
   });
 
-  // Dastlabki total narxni yangilash
   updateTotalPrice();
 });
 
